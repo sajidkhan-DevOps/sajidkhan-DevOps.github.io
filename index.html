@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sajid Khan — DevOps & Cloud Engineer</title>
+<meta name="description" content="Sajid Khan — DevOps Engineer specializing in Azure, Terraform, Kubernetes and CI/CD automation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- pipeline rail : signature nav element -->
+<nav class="rail" id="rail" aria-label="Section pipeline">
+  <div class="rail-track">
+    <div class="rail-fill" id="railFill"></div>
+  </div>
+  <ul class="rail-stages">
+    <li data-target="init"><button class="stage-btn"><span class="stage-dot"></span><span class="stage-label">init</span></button></li>
+    <li data-target="build"><button class="stage-btn"><span class="stage-dot"></span><span class="stage-label">build</span></button></li>
+    <li data-target="deploy"><button class="stage-btn"><span class="stage-dot"></span><span class="stage-label">deploy</span></button></li>
+    <li data-target="release"><button class="stage-btn"><span class="stage-dot"></span><span class="stage-label">release</span></button></li>
+    <li data-target="connect"><button class="stage-btn"><span class="stage-dot"></span><span class="stage-label">connect</span></button></li>
+  </ul>
+</nav>
+
+<!-- mobile top progress -->
+<div class="mobile-progress" aria-hidden="true"><div class="mobile-progress-fill" id="mobileFill"></div></div>
+
+<header class="hero" id="top">
+  <div class="hero-inner">
+    <p class="eyebrow">$ ssh sajid@portfolio &nbsp;—&nbsp; connection established</p>
+    <div class="terminal" id="terminal">
+      <div class="terminal-bar">
+        <span class="tdot r"></span><span class="tdot y"></span><span class="tdot g"></span>
+        <span class="terminal-title">sajid@devops:~</span>
+      </div>
+      <div class="terminal-body" id="terminalBody"></div>
+    </div>
+
+    <h1 class="hero-title">Sajid Khan</h1>
+    <p class="hero-role">DevOps &amp; Cloud Engineer</p>
+    <p class="hero-tagline">I turn infrastructure into code — and code into deployments that just ship.</p>
+
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#deploy">View projects</a>
+      <a class="btn btn-ghost" href="assets/Sajid_Khan_Resume.pdf" download>Download résumé ↓</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- INIT / ABOUT -->
+  <section class="section" id="init">
+    <div class="section-inner">
+      <p class="stage-tag">01 · init</p>
+      <h2 class="section-title">About</h2>
+      <div class="about-grid">
+        <p class="about-text">
+          I'm a DevOps Engineer based in Lucknow, currently interning at <strong>DevOps Insiders</strong>,
+          where I build CI/CD pipelines and manage cloud infrastructure on Microsoft Azure. My work sits at the
+          intersection of Infrastructure as Code, container orchestration and automated deployment —
+          I like taking a manual, error-prone release process and turning it into something that runs itself.
+        </p>
+        <p class="about-text">
+          I hold a Bachelor's degree in Computer Applications (BCA) from Integral University, Lucknow, and I'm
+          most recently focused on deploying containerized applications to Kubernetes with fully automated
+          GitHub Actions pipelines. Always shipping something new.
+        </p>
+      </div>
+      <div class="status-strip">
+        <div class="status-chip"><span class="chip-dot ok"></span>Available for opportunities</div>
+        <div class="status-chip">📍 Lucknow, India</div>
+        <div class="status-chip">🎓 BCA, Integral University</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BUILD / SKILLS -->
+  <section class="section section-alt" id="build">
+    <div class="section-inner">
+      <p class="stage-tag">02 · build</p>
+      <h2 class="section-title">Skills</h2>
+      <p class="section-sub">// the toolchain I build and ship with</p>
+
+      <div class="skills-grid" id="skillsGrid"></div>
+    </div>
+  </section>
+
+  <!-- DEPLOY / PROJECTS -->
+  <section class="section" id="deploy">
+    <div class="section-inner">
+      <p class="stage-tag">03 · deploy</p>
+      <h2 class="section-title">Projects</h2>
+      <p class="section-sub">// end-to-end builds, provisioned and shipped</p>
+
+      <div class="projects-list" id="projectsList"></div>
+    </div>
+  </section>
+
+  <!-- RELEASE / EXPERIENCE -->
+  <section class="section section-alt" id="release">
+    <div class="section-inner">
+      <p class="stage-tag">04 · release</p>
+      <h2 class="section-title">Experience</h2>
+      <p class="section-sub">// commit history</p>
+
+      <div class="commit-log" id="commitLog"></div>
+    </div>
+  </section>
+
+  <!-- CONNECT / CONTACT -->
+  <section class="section" id="connect">
+    <div class="section-inner">
+      <p class="stage-tag">05 · connect</p>
+      <h2 class="section-title">Let's talk</h2>
+      <p class="section-sub">// open a connection</p>
+
+      <div class="connect-card">
+        <pre class="connect-output"><span class="c-key">$</span> cat contact.yaml
+<span class="c-yaml-key">email:</span>    <a class="c-link" href="mailto:sajidkhan299720@gmail.com">sajidkhan299720@gmail.com</a>
+<span class="c-yaml-key">phone:</span>    <a class="c-link" href="tel:+916386605226">+91 63866 05226</a>
+<span class="c-yaml-key">github:</span>   <a class="c-link" href="https://github.com/sajidkhan-DevOps" target="_blank" rel="noopener">github.com/sajidkhan-DevOps</a>
+<span class="c-yaml-key">linkedin:</span> <a class="c-link" href="https://www.linkedin.com/in/sajid-khan-524542396/" target="_blank" rel="noopener">linkedin.com/in/sajid-khan</a>
+<span class="c-yaml-key">location:</span> Lucknow, Uttar Pradesh, India</pre>
+
+        <div class="connect-actions">
+          <a class="btn btn-primary" href="mailto:sajidkhan299720@gmail.com">Email me</a>
+          <a class="btn btn-ghost" href="assets/Sajid_Khan_Resume.pdf" download>Download résumé ↓</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>designed &amp; deployed by Sajid Khan · <span id="year"></span></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
