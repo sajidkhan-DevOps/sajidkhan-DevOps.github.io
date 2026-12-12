@@ -3,144 +3,274 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sajid Khan — DevOps & Cloud Engineer</title>
-<meta name="description" content="Sajid Khan — DevOps Engineer specializing in Azure, Terraform, Kubernetes and CI/CD automation.">
+<title>Sajid Khan · DevOps & Cloud Engineer</title>
+<meta name="description" content="Sajid Khan, DevOps & Cloud Engineer in Lucknow. I run the production deployment of HungryKart and build on Azure with Terraform, Docker, Kubernetes (AKS) and GitHub Actions.">
+<meta name="theme-color" content="#07090d">
+<link rel="canonical" href="https://sajidkhan-devops.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sajid Khan · DevOps & Cloud Engineer">
+<meta property="og:description" content="Production deployments, Azure, Terraform, AKS and CI/CD. See the projects and the pipelines behind them.">
+<meta property="og:url" content="https://sajidkhan-devops.github.io/">
+<meta property="og:image" content="https://sajidkhan-devops.github.io/og.png">
+<meta name="twitter:card" content="summary_large_image">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Sajid Khan","jobTitle":"DevOps & Cloud Engineer","address":{"@type":"PostalAddress","addressLocality":"Lucknow","addressCountry":"IN"},"url":"https://sajidkhan-devops.github.io/","sameAs":["https://github.com/sajidkhan-DevOps","https://www.linkedin.com/in/sajid-khan-524542396"]}
+</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<!-- pipeline rail : signature nav element -->
-<nav class="rail" id="rail" aria-label="Section pipeline">
-  <div class="rail-track">
-    <div class="rail-fill" id="railFill"></div>
-  </div>
-  <ul class="rail-stages">
-    <li data-target="init"><button class="stage-btn"><span class="stage-dot"></span><span class="stage-label">init</span></button></li>
-    <li data-target="build"><button class="stage-btn"><span class="stage-dot"></span><span class="stage-label">build</span></button></li>
-    <li data-target="deploy"><button class="stage-btn"><span class="stage-dot"></span><span class="stage-label">deploy</span></button></li>
-    <li data-target="release"><button class="stage-btn"><span class="stage-dot"></span><span class="stage-label">release</span></button></li>
-    <li data-target="connect"><button class="stage-btn"><span class="stage-dot"></span><span class="stage-label">connect</span></button></li>
-  </ul>
-</nav>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div class="noise" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><span id="progress"></span></div>
 
-<!-- mobile top progress -->
-<div class="mobile-progress" aria-hidden="true"><div class="mobile-progress-fill" id="mobileFill"></div></div>
-
-<header class="hero" id="top">
-  <div class="hero-inner">
-    <p class="eyebrow">$ ssh sajid@portfolio &nbsp;—&nbsp; connection established</p>
-    <div class="terminal" id="terminal">
-      <div class="terminal-bar">
-        <span class="tdot r"></span><span class="tdot y"></span><span class="tdot g"></span>
-        <span class="terminal-title">sajid@devops:~</span>
-      </div>
-      <div class="terminal-body" id="terminalBody"></div>
-    </div>
-
-    <h1 class="hero-title">Sajid Khan</h1>
-    <p class="hero-role">DevOps &amp; Cloud Engineer</p>
-    <p class="hero-tagline">I turn infrastructure into code — and code into deployments that just ship.</p>
-
-    <div class="hero-cta">
-      <a class="btn btn-primary" href="#deploy">View projects</a>
-      <a class="btn btn-ghost" href="assets/Sajid_Khan_Resume.pdf" download>Download résumé ↓</a>
-    </div>
-  </div>
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Sajid Khan, home">
+    <span class="brand-mark">SK</span><span class="brand-path">~/sajid<span class="caret">_</span></span>
+  </a>
+  <nav aria-label="Main">
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">about</a></li>
+      <li><a href="#pipeline">pipeline</a></li>
+      <li><a href="#projects">projects</a></li>
+      <li><a href="#skills">stack</a></li>
+      <li><a href="#experience">experience</a></li>
+      <li><a href="#contact">contact</a></li>
+    </ul>
+  </nav>
+  <a class="btn btn-sm btn-primary nav-cta" href="Sajid_Khan_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+  <button type="button" class="menu" id="menu" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
 </header>
 
-<main>
+<main id="main">
 
-  <!-- INIT / ABOUT -->
-  <section class="section" id="init">
-    <div class="section-inner">
-      <p class="stage-tag">01 · init</p>
-      <h2 class="section-title">About</h2>
-      <div class="about-grid">
-        <p class="about-text">
-          I'm a DevOps Engineer based in Lucknow, currently interning at <strong>DevOps Insiders</strong>,
-          where I build CI/CD pipelines and manage cloud infrastructure on Microsoft Azure. My work sits at the
-          intersection of Infrastructure as Code, container orchestration and automated deployment —
-          I like taking a manual, error-prone release process and turning it into something that runs itself.
-        </p>
-        <p class="about-text">
-          I hold a Bachelor's degree in Computer Applications (BCA) from Integral University, Lucknow, and I'm
-          most recently focused on deploying containerized applications to Kubernetes with fully automated
-          GitHub Actions pipelines. Always shipping something new.
-        </p>
-      </div>
-      <div class="status-strip">
-        <div class="status-chip"><span class="chip-dot ok"></span>Available for opportunities</div>
-        <div class="status-chip">📍 Lucknow, India</div>
-        <div class="status-chip">🎓 BCA, Integral University</div>
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="status"><span class="pulse"></span>Open to DevOps / Cloud roles</p>
+      <h1 class="hero-title">
+        <span class="line"><span class="reveal">Sajid Khan</span></span>
+        <span class="line sub"><span class="reveal">I ship infrastructure</span></span>
+        <span class="line sub"><span class="reveal">that <span class="rotator" id="rotator">runs production.</span></span></span>
+      </h1>
+      <p class="hero-lede">DevOps &amp; Cloud Engineer in Lucknow. I run the deployment and server side of <strong>HungryKart</strong>, a live food delivery platform, and build on Azure with Terraform, Docker, AKS and GitHub Actions.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary magnetic" href="#projects">See my work <span aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost magnetic" href="https://github.com/sajidkhan-DevOps" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.11.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.7 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+          GitHub
+        </a>
       </div>
     </div>
-  </section>
 
-  <!-- BUILD / SKILLS -->
-  <section class="section section-alt" id="build">
-    <div class="section-inner">
-      <p class="stage-tag">02 · build</p>
-      <h2 class="section-title">Skills</h2>
-      <p class="section-sub">// the toolchain I build and ship with</p>
-
-      <div class="skills-grid" id="skillsGrid"></div>
+    <div class="terminal tilt">
+      <div class="term-bar"><i></i><i></i><i></i><span>sajid@prod: ~/hungrykart</span></div>
+      <pre class="term-body" id="term" aria-live="off"></pre>
     </div>
-  </section>
+  </div>
 
-  <!-- DEPLOY / PROJECTS -->
-  <section class="section" id="deploy">
-    <div class="section-inner">
-      <p class="stage-tag">03 · deploy</p>
-      <h2 class="section-title">Projects</h2>
-      <p class="section-sub">// end-to-end builds, provisioned and shipped</p>
+  <div class="wrap stats" id="stats">
+    <div class="stat"><b data-count="1">0</b><span>live production platform I deploy and run</span></div>
+    <div class="stat"><b data-count="4">0</b><span>public repos with green CI pipelines</span></div>
+    <div class="stat"><b data-count="127">0</b><span>Checkov security checks passing in my landing zone</span></div>
+    <div class="stat"><b data-count="0" data-final="0">0</b><span>long-lived cloud secrets in CI, thanks to OIDC</span></div>
+  </div>
 
-      <div class="projects-list" id="projectsList"></div>
+  <a class="scroll-hint" href="#about" aria-label="Scroll down"><span></span></a>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marquee"></div>
+</div>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="wrap">
+    <header class="sec-head reveal-up">
+      <span class="sec-num">01</span>
+      <h2 class="scramble">About</h2>
+    </header>
+    <div class="about-grid">
+      <div class="about-text reveal-up">
+        <p class="big">I like taking a release that someone does by hand at midnight and turning it into a pipeline that nobody has to think about.</p>
+        <p>Right now I'm a <strong>DevOps Engineer Intern at DevOps Insiders</strong>, working with Azure, Terraform and Azure DevOps. Outside that, I handle the production side of <strong>HungryKart</strong>: the Ubuntu server, Docker Compose, Nginx, the firewall, releases and rollbacks, plus Android release builds for the Play Store.</p>
+        <p>I'm in the final year of my BCA at Integral University, Lucknow. I learn by building real things, and every project on this page has its code and pipeline public on GitHub, except HungryKart, which has a case study instead because the app code is private.</p>
+      </div>
+      <ul class="about-cards">
+        <li class="card glow reveal-up"><span class="ico">⎈</span><div><b>Production first</b><p>I run a live platform with real users, not just labs.</p></div></li>
+        <li class="card glow reveal-up"><span class="ico">⛨</span><div><b>Security in the pipeline</b><p>Checkov, Trivy, OIDC and least privilege from day one.</p></div></li>
+        <li class="card glow reveal-up"><span class="ico">⟳</span><div><b>Automate the second time</b><p>If I've done it twice, it becomes a script or a workflow.</p></div></li>
+      </ul>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- RELEASE / EXPERIENCE -->
-  <section class="section section-alt" id="release">
-    <div class="section-inner">
-      <p class="stage-tag">04 · release</p>
-      <h2 class="section-title">Experience</h2>
-      <p class="section-sub">// commit history</p>
+<!-- PIPELINE -->
+<section class="section section-alt" id="pipeline">
+  <div class="wrap">
+    <header class="sec-head reveal-up">
+      <span class="sec-num">02</span>
+      <h2 class="scramble">How I ship</h2>
+      <p class="sec-sub">The pipeline pattern behind my repos. Every push goes through checks before anything reaches the cloud.</p>
+    </header>
 
-      <div class="commit-log" id="commitLog"></div>
+    <div class="pipe reveal-up" id="pipe">
+      <div class="pipe-track"><span class="pipe-fill" id="pipeFill"></span><span class="packet" id="packet"></span></div>
+      <ol class="pipe-stages" id="pipeStages"></ol>
     </div>
-  </section>
 
-  <!-- CONNECT / CONTACT -->
-  <section class="section" id="connect">
-    <div class="section-inner">
-      <p class="stage-tag">05 · connect</p>
-      <h2 class="section-title">Let's talk</h2>
-      <p class="section-sub">// open a connection</p>
+    <div class="pipe-log reveal-up">
+      <div class="term-bar"><i></i><i></i><i></i><span>github actions · run log</span></div>
+      <pre id="pipeLog"></pre>
+    </div>
+  </div>
+</section>
 
-      <div class="connect-card">
-        <pre class="connect-output"><span class="c-key">$</span> cat contact.yaml
-<span class="c-yaml-key">email:</span>    <a class="c-link" href="mailto:sajidkhan299720@gmail.com">sajidkhan299720@gmail.com</a>
-<span class="c-yaml-key">phone:</span>    <a class="c-link" href="tel:+916386605226">+91 63866 05226</a>
-<span class="c-yaml-key">github:</span>   <a class="c-link" href="https://github.com/sajidkhan-DevOps" target="_blank" rel="noopener">github.com/sajidkhan-DevOps</a>
-<span class="c-yaml-key">linkedin:</span> <a class="c-link" href="https://www.linkedin.com/in/sajid-khan-524542396/" target="_blank" rel="noopener">linkedin.com/in/sajid-khan</a>
-<span class="c-yaml-key">location:</span> Lucknow, Uttar Pradesh, India</pre>
+<!-- PROJECTS -->
+<section class="section" id="projects">
+  <div class="wrap">
+    <header class="sec-head reveal-up">
+      <span class="sec-num">03</span>
+      <h2 class="scramble">Projects</h2>
+      <p class="sec-sub">Real code, real pipelines. The badges are live and pulled from GitHub Actions.</p>
+    </header>
 
-        <div class="connect-actions">
-          <a class="btn btn-primary" href="mailto:sajidkhan299720@gmail.com">Email me</a>
-          <a class="btn btn-ghost" href="assets/Sajid_Khan_Resume.pdf" download>Download résumé ↓</a>
+    <article class="feature card glow reveal-up">
+      <div class="feature-copy">
+        <span class="tag-live"><span class="pulse"></span>live in production</span>
+        <h3>HungryKart · food delivery platform</h3>
+        <p>A FastAPI backend, a Next.js admin panel and Flutter apps on the Google Play Store. I own the production server and the releases.</p>
+        <ul class="ticks">
+          <li>Docker Compose (backend, admin, Redis) on Ubuntu behind Nginx</li>
+          <li>UFW firewall with only 80/443 public, Nginx rate limits (429 on abuse) and security headers</li>
+          <li>Managed Supabase Postgres + PostGIS through the pooler, so no database port on the server</li>
+          <li>Releases by a separate deploy user, with git-based rollback to the last good commit</li>
+          <li>Built the admin pricing engine: markup, discounts, GST, platform charge and distance-based delivery fees</li>
+          <li>Terraform + GitHub Actions path to AKS and ACR</li>
+        </ul>
+        <div class="chips"><span>FastAPI</span><span>Next.js</span><span>Flutter</span><span>Docker</span><span>Nginx</span><span>Supabase</span><span>Redis</span><span>Terraform</span><span>AKS</span></div>
+        <div class="links">
+          <a class="btn btn-primary btn-sm" href="https://github.com/sajidkhan-DevOps/hungrykart-devops-case-study" target="_blank" rel="noopener">Read the case study →</a>
+          <a class="btn btn-ghost btn-sm" href="https://hungrykart.in" target="_blank" rel="noopener">hungrykart.in ↗</a>
         </div>
       </div>
+      <div class="arch">
+        <svg viewBox="0 0 420 360" role="img">
+          <title>Apps and admin go through UFW and Nginx to Docker Compose services, which use Supabase Postgres</title>
+          <defs>
+            <linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#5cf2b0"/><stop offset="1" stop-color="#4da3ff"/></linearGradient>
+          </defs>
+          <g class="arch-nodes">
+            <rect x="20" y="20" width="110" height="40" rx="9"/><text x="75" y="45">Customer app</text>
+            <rect x="155" y="20" width="110" height="40" rx="9"/><text x="210" y="45">Seller app</text>
+            <rect x="290" y="20" width="110" height="40" rx="9"/><text x="345" y="45">Admin panel</text>
+            <rect class="hl" x="95" y="105" width="230" height="44" rx="10"/><text x="210" y="132">UFW · Nginx · TLS · rate limits</text>
+            <rect class="box" x="40" y="185" width="340" height="80" rx="12"/><text class="lbl" x="56" y="203">docker compose</text>
+            <rect x="58" y="214" width="96" height="36" rx="8"/><text x="106" y="237">backend</text>
+            <rect x="162" y="214" width="96" height="36" rx="8"/><text x="210" y="237">admin</text>
+            <rect x="266" y="214" width="96" height="36" rx="8"/><text x="314" y="237">redis</text>
+            <rect class="hl2" x="110" y="300" width="200" height="44" rx="10"/><text x="210" y="327">Supabase Postgres + PostGIS</text>
+          </g>
+          <g class="arch-lines" stroke="url(#ln)">
+            <path d="M75 60 V82 H210 V105"/><path d="M210 60 V105"/><path d="M345 60 V82 H210"/>
+            <path d="M210 149 V185"/><path d="M106 265 V282 H210 V300"/>
+          </g>
+          <g class="arch-dots">
+            <circle r="3.5"><animateMotion dur="2.6s" repeatCount="indefinite" path="M75 60 V82 H210 V105 V185"/></circle>
+            <circle r="3.5"><animateMotion dur="2.6s" begin=".9s" repeatCount="indefinite" path="M345 60 V82 H210 V105 V185"/></circle>
+            <circle r="3.5"><animateMotion dur="2.2s" begin=".4s" repeatCount="indefinite" path="M106 265 V282 H210 V300"/></circle>
+          </g>
+        </svg>
+      </div>
+    </article>
+
+    <div class="grid-projects" id="projectGrid"></div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section section-alt" id="skills">
+  <div class="wrap">
+    <header class="sec-head reveal-up">
+      <span class="sec-num">04</span>
+      <h2 class="scramble">Stack</h2>
+      <p class="sec-sub">Tools I use every week, grouped the way I think about them.</p>
+    </header>
+    <div class="skills" id="skillGrid"></div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="section" id="experience">
+  <div class="wrap">
+    <header class="sec-head reveal-up">
+      <span class="sec-num">05</span>
+      <h2 class="scramble">Experience</h2>
+      <p class="sec-sub">git log --oneline --graph</p>
+    </header>
+    <ol class="timeline" id="timeline"></ol>
+  </div>
+</section>
+
+<!-- GITHUB LIVE -->
+<section class="section section-alt" id="activity">
+  <div class="wrap">
+    <header class="sec-head reveal-up">
+      <span class="sec-num">06</span>
+      <h2 class="scramble">Latest on GitHub</h2>
+      <p class="sec-sub">Pulled live from the GitHub API each time the page loads.</p>
+    </header>
+    <div class="gh-grid" id="ghGrid">
+      <div class="gh-skel"></div><div class="gh-skel"></div><div class="gh-skel"></div>
     </div>
-  </section>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+  <div class="wrap">
+    <header class="sec-head center reveal-up">
+      <span class="sec-num">07</span>
+      <h2 class="scramble">Let's work together</h2>
+      <p class="sec-sub">Hiring for DevOps, cloud or platform work? Send me a message.</p>
+    </header>
+    <div class="contact-card card glow reveal-up">
+      <pre class="yaml"><span class="c">$</span> cat contact.yaml
+<span class="k">email:</span>    <a href="mailto:sajidkhan299720@gmail.com">sajidkhan299720@gmail.com</a> <button type="button" class="copy" data-copy="sajidkhan299720@gmail.com" aria-label="Copy email">copy</button>
+<span class="k">phone:</span>    <a href="tel:+916386605226">+91 63866 05226</a>
+<span class="k">linkedin:</span> <a href="https://www.linkedin.com/in/sajid-khan-524542396" target="_blank" rel="noopener">in/sajid-khan-524542396</a>
+<span class="k">github:</span>   <a href="https://github.com/sajidkhan-DevOps" target="_blank" rel="noopener">github.com/sajidkhan-DevOps</a>
+<span class="k">location:</span> Lucknow, India</pre>
+      <div class="contact-cta">
+        <a class="btn btn-primary magnetic" href="mailto:sajidkhan299720@gmail.com?subject=Opportunity%20for%20Sajid%20Khan">Email me</a>
+        <a class="btn btn-ghost magnetic" href="https://www.linkedin.com/in/sajid-khan-524542396" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-ghost magnetic" href="Sajid_Khan_Resume.pdf" download>Download resume ↓</a>
+      </div>
+    </div>
+  </div>
+</section>
 
 </main>
 
 <footer class="footer">
-  <p>designed &amp; deployed by Sajid Khan · <span id="year"></span></p>
+  <div class="wrap foot">
+    <span>© <span id="year"></span> Sajid Khan</span>
+    <span class="foot-mono">static site · GitHub Pages · CI on every push</span>
+    <a href="#top">back to top ↑</a>
+  </div>
 </footer>
 
-<script src="script.js"></script>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="script.js" defer></script>
 </body>
 </html>

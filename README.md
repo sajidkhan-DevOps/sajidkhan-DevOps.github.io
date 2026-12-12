@@ -1,41 +1,37 @@
-# Sajid Khan — DevOps & Cloud Engineer Portfolio
+# sajidkhan-devops.github.io
 
-A single-page, dark "terminal/CI-CD pipeline" themed portfolio. Pure HTML/CSS/JS —
-no build step, no dependencies. Works anywhere static files are served.
+[![site-check](https://github.com/sajidkhan-DevOps/sajidkhan-DevOps.github.io/actions/workflows/site-check.yml/badge.svg)](https://github.com/sajidkhan-DevOps/sajidkhan-DevOps.github.io/actions/workflows/site-check.yml)
 
-## Files
-```
-index.html   → structure
-style.css    → design system (all colors/fonts as CSS variables at the top)
-script.js    → terminal typing animation, project/skills data, scroll-spy nav
-assets/Sajid_Khan_Resume.pdf → downloadable résumé (linked from the site)
-```
+My portfolio: **https://sajidkhan-devops.github.io**
 
-## Preview locally
-Open `index.html` directly in any browser — double-click it, or run:
+![Preview](og.png)
+
+## What's on it
+
+- **Hero terminal** that replays a real HungryKart release (`git pull` → `docker compose up -d --build` → firewall check)
+- **Animated CI/CD pipeline** showing the commit → test → security scan → build → approval → deploy flow my repos use
+- **Projects** with **live GitHub Actions badges**, so a visitor can see the pipelines pass
+- **Live GitHub feed** loaded from the GitHub API on each visit
+- Experience timeline styled as `git log`, stack, and contact
+
+## How it's built
+
+| | |
+|---|---|
+| Stack | Plain HTML, CSS and JavaScript. No framework, no build step |
+| Hosting | GitHub Pages from `main` |
+| Animation | Canvas network background, IntersectionObserver reveals, CSS keyframes |
+| Accessibility | Respects `prefers-reduced-motion`, keyboard focus styles, skip link, semantic landmarks |
+| SEO | Open Graph image, JSON-LD `Person` schema, canonical URL, custom 404 |
+| CI | `site-check` workflow: HTML validation, JS syntax check, broken local link check on every push |
+
+## Edit content
+
+All projects, skills and experience are data arrays at the top of [`script.js`](script.js). Change them and the page re-renders.
+
 ```bash
-python3 -m http.server 8080
+python3 -m http.server 8080   # preview at http://localhost:8080
 ```
-then visit `http://localhost:8080`.
 
-## Deploy to GitHub Pages (free hosting)
-1. Create a new repo on GitHub, e.g. `sajidkhan-DevOps.github.io`
-   (naming it exactly `<username>.github.io` makes it live at the root URL).
-2. Push these files to the repo's `main` branch:
-   ```bash
-   git init
-   git add .
-   git commit -m "Add portfolio site"
-   git branch -M main
-   git remote add origin https://github.com/sajidkhan-DevOps/sajidkhan-DevOps.github.io.git
-   git push -u origin main
-   ```
-3. On GitHub: Settings → Pages → Source → select `main` branch, `/root` folder → Save.
-4. Site goes live in ~1 minute at `https://sajidkhan-DevOps.github.io`.
-
-If you'd rather keep it as a regular repo (e.g. `portfolio`), the URL will instead be
-`https://sajidkhan-DevOps.github.io/portfolio/`.
-
-## Editing content
-All text content — projects, skills, experience — lives as data objects at the top of
-`script.js`. Update the arrays there; the page re-renders from that data automatically.
+---
+**Sajid Khan** · DevOps & Cloud Engineer · [LinkedIn](https://www.linkedin.com/in/sajid-khan-524542396) · [GitHub](https://github.com/sajidkhan-DevOps)
